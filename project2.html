@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website of LCH Website - Project 2</title>
+    <style>
+      body {
+        color: #ff7f50;
+      }
+
+      section {
+        border: 1px solid black;
+        margin: 10px 0;
+        padding: 15px;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Georgia", serif;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      td,
+      th {
+        border: 1px solid black;
+        padding: 8px;
+      }
+
+      a {
+        transition: color 0.3s ease;
+      }
+      a:hover {
+        color: #b22222;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #333;
+      }
+
+      nav li {
+        float: left;
+      }
+
+      nav li a {
+        display: block;
+        color: #87cefa;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      nav li a:hover {
+        background-color: #ffffe0;
+      }
+
+      .active {
+        background-color: #ffb6c1;
+      }
+
+      .dropdown {
+        float: left;
+        overflow: hidden;
+      }
+
+      .dropdown .dropbtn {
+        font-size: 16px;
+        border: none;
+        outline: none;
+        color: #87cefa;
+        padding: 14px 16px;
+        background-color: inherit;
+        font-family: inherit;
+        margin: 0;
+      }
+
+      .dropdown:hover .dropbtn {
+        background-color: #ffb6c1;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+      @media screen and (max-width: 600px) {
+        nav li,
+        .dropdown {
+          float: none;
+          width: 100%;
+        }
+        nav li a,
+        .dropdown .dropbtn {
+          text-align: left;
+        }
+        .dropdown-content {
+          position: relative;
+        }
+      }
+
+      header {
+        background-color: black;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body style="margin: 0; font-family: Arial, sans-serif">
+
+    <header>
+      <h1>JyLee's Website</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li class="dropdown">
+          <a href="javascript:void(0)" class="dropbtn">Projects</a>
+          <div class="dropdown-content">
+            <a href="project1.html">S-L Project</a>
+            <a class="active" href="project2.html">Simulation Project</a>
+          </div>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section>
+        <h2>Simulation project</h2>
+        <p>
+          During my major, I have involved a simulation project that aim to find
+          the maximun profits of the Mc'Donald in FuTai with limited resourses. I have
+          used the Monte Carlo method to simulate the customers' arrival and
+          their orders. Our biggest objective is to adjust the number of
+          mechines and workers to maximize the profits. I have used Python to
+          write the code and I have also used Excel to analyze the data. This
+          project has helped me to understand the importance of data analysis
+          and how to use it to make better decisions.
+        </p>
+      </section>
+      <section>
+        <h3>Task demonstration</h3>
+        <p>
+          The best adjustment that we found in the project:
+          <table>
+            <tr>
+              <th>Number of Mechines</th>
+              <th>Number of Workers</th>
+              <th>Maximum Profits eliminated</th>
+            </tr>
+            <tr>
+              <td>3 → 4</td>
+              <td>15 → 14</td>
+              <td>$13,688/hrs</td>
+            </tr>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

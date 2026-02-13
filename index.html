@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website of LCH Website - Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- External CSS  -->
+
+    <style>
+      body {
+        color: #ff7f50;
+      }
+      section {
+        border: 1px solid black;
+        margin: 10px 0;
+        padding: 15px;
+      }
+      main {
+        padding: 20px;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Georgia", serif;
+      }
+
+      a {
+        transition: color 0.3s ease;
+      }
+      a:hover {
+        color: #b22222;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #333;
+      }
+
+      nav li {
+        float: left;
+      }
+
+      nav li a {
+        display: block;
+        color: #87cefa;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      nav li a:hover {
+        background-color: #ffffe0;
+      }
+
+      .active {
+        background-color: #ffb6c1;
+      }
+
+      .dropdown {
+        float: left;
+        overflow: hidden;
+      }
+
+      .dropdown .dropbtn {
+        font-size: 16px;
+        border: none;
+        outline: none;
+        color: #87cefa;
+        padding: 14px 16px;
+        background-color: inherit;
+        font-family: inherit;
+        margin: 0;
+      }
+
+      .dropdown:hover .dropbtn {
+        background-color: #ffb6c1;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+      @media screen and (max-width: 600px) {
+        nav li,
+        .dropdown {
+          float: none;
+          width: 100%;
+        }
+        nav li a,
+        .dropdown .dropbtn {
+          text-align: left;
+        }
+        .dropdown-content {
+          position: relative;
+        }
+      }
+
+      form {
+        max-width: 400px;
+        margin: 20px 0;
+      }
+      input,
+      button {
+        width: 100%;
+        padding: 10px;
+        margin: 5px 0;
+      }
+      button {
+        background-color: #dc143c;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      /* internal CSS */
+      header {
+        background-color: black;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body style="margin: 0; font-family: Arial, sans-serif">
+    <!-- Inline CSS -->
+
+    <header>
+      <h1>JyLee's Website</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a class="active" href="home.html">Home</a></li>
+        <li class="dropdown">
+          <a href="javascript:void(0)" class="dropbtn">Projects</a>
+          <div class="dropdown-content">
+            <a href="project1.html">S-L Project</a>
+            <a href="project2.html">Simulation Project</a>
+          </div>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Personal Information</h2>
+        <p>
+          My name is Lee Chun Ho, Jimmy. I am a year four student in Lingnan
+          University, majoring in data science. I like to listen to Conto pop
+          music and watch movies in my free time.
+        </p>
+      </section>
+
+      <section>
+        <h3>Learned Skills</h3>
+        <p>As a data science student, I have learned the following skills:</p>
+        <ul>
+          <li>Python: Programming and data analysis</li>
+          <li>Database management: Designing and querying databases</li>
+          <li>
+            Deep learning: Understanding neural networks and machine learning
+            models
+          </li>
+          <li>Good communication and teamwork skills</li>
+          <li>Good language skills in both English and Chinese</li>
+        </ul>
+        <p>
+          To know more about my past projects' experience, please visit the
+          Projects section.
+        </p>
+      </section>
+
+      <section>
+        <h4>Feel free to leave your contacts!</h4>
+        <form
+          onsubmit="
+            handleSubmit(this);
+            return false;
+          "
+        >
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="Enter your name"
+          />
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Enter your email"
+          />
+          <button type="submit">Submit</button>
+          <p id="form-message" style="display: none; color: green">
+            Thank you for subscribing!
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      function handleSubmit(form) {
+        const name = form.name.value;
+        const email = form.email.value;
+        if (name && email) {
+          document.getElementById("form-message").style.display = "block";
+          document.getElementById("form-message").textContent =
+            `Submitted: Name - ${name}, Email - ${email}`;
+          form.reset();
+        } else {
+          alert("Please fill in all fields.");
+        }
+      }
+    </script>
+  </body>
+</html>
